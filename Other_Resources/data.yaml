@@ -33,4 +33,9 @@
   url: https://petewarden.com/
   description:
 
+-
+  name: Awesome Embodied AI
+  url: https://github.com/fendouai/awesome-embodied-ai
+  description: Curated robotics resources including edge perception and deployment examples
+
 ...

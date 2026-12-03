@@ -221,6 +221,10 @@ Competition with focus on the best vision solutions that can simultaneously achi
 
 Embedded and mobile deep learning research resources
 
+### [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+
+Curated robotics resources including edge perception and deployment examples
+
 ### [Awesome Pruning](https://github.com/he-y/Awesome-Pruning)
 
 A curated list of neural network pruning resources
