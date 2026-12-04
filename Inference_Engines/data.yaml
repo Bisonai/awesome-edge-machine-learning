@@ -171,8 +171,6 @@
     platform: Microcontrollers (Cortex-M, ESP32)
     gpu: false
 
-...
-
 -
     name: Ambit
     company: Lab Ambient
@@ -180,3 +178,5 @@
     documentation: https://lab-ambient.github.io/ambit/
     platform: macOS, Linux
     gpu: false
+
+...
