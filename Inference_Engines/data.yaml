@@ -172,3 +172,11 @@
     gpu: false
 
 ...
+
+-
+    name: Ambit
+    company: Lab Ambient
+    sourcecode: https://github.com/lab-ambient/ambit
+    documentation: https://lab-ambient.github.io/ambit/
+    platform: macOS, Linux
+    gpu: false
