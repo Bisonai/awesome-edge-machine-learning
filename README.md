@@ -244,6 +244,10 @@ Machine learning tutorials targeted for iOS devices
 
 ### [Pete Warden's blog](https://petewarden.com/)
 
+### [XChips](https://xchips.org/)
+
+Open, physics-calibrated (2.00% MAPE Roofline) edge AI chip LLM benchmark across 82 SoCs/NPUs and 15 models (Qwen3.5, Gemma 4 E2B, 35B MoE)
+
 
 
 ## Contribute
