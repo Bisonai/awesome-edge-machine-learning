@@ -238,6 +238,10 @@ A curated list of neural network pruning resources
 
 Collection of recent methods on DNN compression and acceleration
 
+### [Jetson Thor DFlash2 replay benchmark](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md)
+
+Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.
+
 ### [Machine Think](https://machinethink.net/)
 
 Machine learning tutorials targeted for iOS devices
