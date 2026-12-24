@@ -48,4 +48,9 @@
   url: https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md
   description: Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.
 
+-
+  name: Cue by Sophon (On-Device Gemma 4 Voice Pipeline — DeepMind Gemmaverse)
+  url: https://heycue.io/
+  description: Production macOS (Apple Silicon notarized) and Windows desktop voice workspace using on-device Gemma 4 text polishing, featured in Google DeepMind's Gemmaverse (https://deepmind.google/models/gemma/gemmaverse/cue-ai/), alongside the open MIT/CC0 Voice Agent Benchmark Landscape (https://github.com/Sophon-LLC/voice-agent-benchmark-landscape).
+
 ...

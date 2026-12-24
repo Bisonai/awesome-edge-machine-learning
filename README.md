@@ -254,6 +254,11 @@ Open, physics-calibrated (2.00% MAPE Roofline) edge AI chip LLM benchmark across
 
 
 
+### [Cue by Sophon (On-Device Gemma 4 Voice Pipeline)](https://heycue.io/)
+
+Production macOS (Apple Silicon notarized) and Windows desktop voice workspace using on-device Gemma 4 text polishing, featured in [Google DeepMind's Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/), alongside the open MIT/CC0 [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape).
+
+
 ## Contribute
 Unlike other awesome list, we are storing data in <a href="https://en.wikipedia.org/wiki/YAML">YAML</a> format and markdown files are generated with `awesome.py` script.
 
