@@ -242,6 +242,10 @@ Collection of recent methods on DNN compression and acceleration
 
 Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.
 
+### [LLM VRAM & NVIDIA GB10 Benchmarks](https://github.com/xiaobaiworld/llm-vram-benchmarks)
+
+Open MIT llama-bench dataset for 7 compact dense and 30B-A3B MoE GGUF models on NVIDIA DGX Spark GB10 (Grace ARM + Blackwell SM 12.1 unified memory), with CUDA VMM vs host UMA memory audits and companion estimator at vram.shellnav.com.
+
 ### [Machine Think](https://machinethink.net/)
 
 Machine learning tutorials targeted for iOS devices
