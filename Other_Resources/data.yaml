@@ -48,4 +48,9 @@
   url: https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md
   description: Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.
 
+-
+  name: LLM VRAM & NVIDIA GB10 Benchmarks
+  url: https://github.com/xiaobaiworld/llm-vram-benchmarks
+  description: Open MIT llama-bench dataset for 7 compact dense and 30B-A3B MoE GGUF models on NVIDIA DGX Spark GB10 (Grace ARM + Blackwell SM 12.1 unified memory), with CUDA VMM vs host UMA memory audits and companion estimator at vram.shellnav.com.
+
 ...
